@@ -1,39 +1,53 @@
 # Hi, I'm miyu4u 👋
 
-**Backend Developer · Node.js / TypeScript**
+[한국어](README.ko.md)
 
-I'm a backend developer with 7+ years of experience building APIs, data pipelines, external integrations, and long-running asynchronous workflows.
+**Backend Engineer · Developer Tooling · AI Agent Engineering**
 
-I have built and operated Koa and NestJS services backed by PostgreSQL, MariaDB/MySQL, Redis, and Elasticsearch in Kubernetes environments. In my public projects, I focus on developer tooling—CLI applications, MCP servers, and coding-agent extensions designed to make terminal and agent workflows safer and more predictable.
+I'm a backend engineer with 7+ years of professional experience building APIs, data pipelines, external service integrations, and long-running asynchronous workflows.
 
-I design with failure modes in mind: clear input contracts, explicit state transitions, controlled retries and fallbacks, safe credential handling, and a clear boundary between preview and execution.
+My professional background is primarily in TypeScript and Node.js, with experience building and operating backend services in Kubernetes environments.
+
+My current interests include AI agent runtimes, developer tooling, distributed systems, and systems programming. I build tools to solve practical problems I encounter in my own development and automation workflows.
+
+I value explicit contracts, predictable behavior, state consistency, failure recovery, and maintainable architecture.
 
 ## Current Focus
 
-- TypeScript and Bun CLI tools with stable contracts and useful diagnostics
-- MCP servers and coding-agent extensions for tool discovery and persistent session state
-- Kubernetes-based homelab automation
+- AI agent harnesses and runtime behavior correction
+- Multi-agent communication and orchestration
+- Developer tooling, CLI applications, and MCP integrations
+- Systems programming with Rust
+- Self-hosted infrastructure and Kubernetes
 
 ## Featured Projects
 
-- **[recurl](https://github.com/miyu4u/recurl)** — A curl-compatible CLI that preserves native `curl` behavior while adding output conversion, HTML sanitization, network policies, and optional browser rendering.
+### AI Agent Engineering
 
-- **[zido](https://github.com/miyu4u/zido)** — Nest.JS MCP & CLI multi architect application that unifies Kakao, Naver, and Google Maps for place search and geocoding, with ordered provider fallback.
+- **[Guiderails](https://github.com/miyu4u/hermes-guiderails)** — A Hermes Agent plugin for rule-based runtime behavior correction, tool-call inspection, artifact validation, and policy management.
 
-- **[pi-extensions-skill-registry](https://github.com/miyu4u/pi-extensions-skill-registry)** — A Pi/OMP extension that indexes `SKILL.md` documents with SQLite FTS5 and BM25, resolves names and aliases, and assembles bounded skill packets for agents.
+- **[Skill Registry](https://github.com/miyu4u/pi-extensions-skill-registry)** — A Pi/OMP extension for skill discovery, SQLite FTS5-based search, and bounded context assembly.
 
-- **[pi-extensions-security](https://github.com/miyu4u/pi-extensions-security)** — OMP extension that Access Control for command execution, execution result, file access.
+- **[Security Extension](https://github.com/miyu4u/pi-extension-security)** — An OMP extension for access control over command execution, execution results, and file operations.
 
-- **[pi-extensions-todo](https://github.com/miyu4u/pi-extensions-todo)** — A persistent todo extension for coding-agent sessions, with Markdown-backed state, task trees, dependencies, and model-facing reminders.
+### Backend & Developer Tooling
 
-- **[toss-invest-cli](https://github.com/miyu4u/toss-invest-cli)** — A Bun and TypeScript CLI for interacting with the Toss Invest OpenAPI from terminal and automation workflows.
+- **[recurl](https://github.com/miyu4u/recurl)** — A curl-compatible CLI with output transformation, HTML sanitization, network policies, and optional browser rendering.
 
-- **[oci-freetier-idle-avoider](https://github.com/miyu4u/oci-freetier-idle-avoider)** — A Kubernetes automation project using CronJobs, DaemonSets, and `sysbench` to schedule periodic workloads on OCI Free Tier.
+- **[zido](https://github.com/miyu4u/zido)** — A unified Maps API integration supporting Kakao, Naver, and Google Maps through MCP and CLI interfaces, with ordered provider fallback.
 
 ## Tech Stack
 
-- **Backend & Tooling:** Node.js · Bun · TypeScript · NestJS · Koa
-- **APIs & Protocols:** REST · GraphQL · MCP
-- **Data & Processing:** PostgreSQL · MariaDB/MySQL · Redis · Elasticsearch
-- **Build & Delivery:** GitHub Actions · GitLab CI · Jenkins
-- **Platform:** Kubernetes · Docker · Oracle Cloud Infrastructure
+| Area | Technologies |
+| --- | --- |
+| Primary Languages | TypeScript, JavaScript |
+| Additional Languages | Python, Rust |
+| Backend & Runtime | Node.js, Bun, NestJS, Koa |
+| APIs & Protocols | REST, GraphQL, MCP |
+| Data & Processing | PostgreSQL, SQLite, MySQL, MariaDB, Redis, Elasticsearch |
+| Infrastructure | Kubernetes, Docker, OCI |
+| CI/CD | GitHub Actions, GitLab CI, Jenkins |
+
+## Engineering Interests
+
+Agent Runtimes · Distributed Systems · Event-driven Architecture · Policy Engines · Developer Experience · Local-first Software
