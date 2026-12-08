@@ -24,6 +24,8 @@ I value explicit contracts, predictable behavior, state consistency, failure rec
 
 ### AI Agent Engineering
 
+- **[Mayhem Interconnect](https://github.com/miyu4u/mayhem-interconnect)** — Harness-agnostic infrastructure for autonomous agent cooperation, negotiation, and orchestration across independent sessions and machines. Built with Rust, TypeScript, and Python, featuring durable messaging, asynchronous IPC/RPC, and native integrations for Pi, Oh My Pi, and Hermes Agent.
+
 - **[Guiderails](https://github.com/miyu4u/hermes-guiderails)** — A Hermes Agent plugin for rule-based runtime behavior correction, tool-call inspection, artifact validation, and policy management.
 
 - **[Skill Registry](https://github.com/miyu4u/pi-extensions-skill-registry)** — A Pi/OMP extension for skill discovery, SQLite FTS5-based search, and bounded context assembly.

@@ -24,6 +24,8 @@ TypeScript와 Node.js를 주력으로 사용하며, Kubernetes 환경에서 백�
 
 ### AI 에이전트 엔지니어링
 
+- **[Mayhem Interconnect](https://github.com/miyu4u/mayhem-interconnect)** — 독립적인 에이전트 세션 간의 자율 협업, 협상 및 오케스트레이션을 위한 하네스 독립적 통신 인프라입니다. Rust, TypeScript, Python으로 구성되며 영속적 메시징, 비동기 IPC/RPC 및 Pi, Oh My Pi, Hermes Agent의 네이티브 연동을 지원합니다.
+
 - **[Guiderails](https://github.com/miyu4u/hermes-guiderails)** — Hermes Agent의 도구 호출과 변경 후 파일 내용을 실행 전에 검사하고, 선언적 규칙에 따라 모델의 행동을 교정하는 런타임 플러그인입니다.
 
 - **[Skill Registry](https://github.com/miyu4u/pi-extensions-skill-registry)** — SQLite FTS5 기반 검색을 활용하여 에이전트 스킬을 탐색하고 제한된 컨텍스트를 구성하는 Pi/OMP 확장입니다.
